@@ -1,0 +1,21 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "tsc-watch --onSuccess \"node dist/index.js\"",
+        "start": "node dist/index",
+        "build": "tsc -p ."
+    },
+    "devDependencies": {
+        "@types/node": "^26.4.0",
+        "tsc-watch": "^7.2.1",
+        "typescript": "^7.0.2"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.7",
+        "ioredis": "^6.0.0",
+        "socket.io": "^4.8.3"
+    }
+}
